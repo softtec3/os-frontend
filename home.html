@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Home</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="topText">
+        <h2 style="text-align: center">OS Theme in web format</h2>
+        <a href="./index.html">Initializing</a>
+      </div>
+      <div class="mockup">
+        <div class="main">
+          <!-- Topbar -->
+          <div class="topbar">
+            <span>2:38 PM</span>
+            <div class="topbarRight">
+              <i class="fa-brands fa-bluetooth-b"></i>
+              <i class="fas fa-bell"></i>
+              <i class="fas fa-wifi"></i>
+              <i class="fas fa-signal"></i>
+              <i class="fas fa-battery-full"></i>
+            </div>
+          </div>
+          <!-- App section -->
+          <div class="appSection">
+            <div onclick="handleApp('./plstore.jpg')" class="appIcon">
+              <img src="./playstore.png" alt="" />
+            </div>
+            <div onclick="handleApp('./filemanager.jpg')" class="appIcon">
+              <img src="./file.png" alt="" />
+            </div>
+            <div onclick="handleApp('./settingapp.jpg')" class="appIcon">
+              <img src="./setting.png" alt="" />
+            </div>
+            <div onclick="handleApp('./mediaPlayer.jpg')" class="appIcon">
+              <img src="./youtube.png" alt="" />
+            </div>
+            <div onclick="handleApp('./musicplayer.jpg')" class="appIcon">
+              <img src="./cd.png" alt="" />
+            </div>
+            <div onclick="handleApp('./dialpad.jpg')" class="appIcon">
+              <img src="./telephone.png" alt="" />
+            </div>
+            <div class="appIcon"><img src="./more.png" alt="" /></div>
+            <div onclick="handleApp('./plstore.jpg')" class="appIcon">
+              <img src="./playstore.png" alt="" />
+            </div>
+            <div onclick="handleApp('./filemanager.jpg')" class="appIcon">
+              <img src="./file.png" alt="" />
+            </div>
+            <div onclick="handleApp('./settingapp.jpg')" class="appIcon">
+              <img src="./setting.png" alt="" />
+            </div>
+            <div onclick="handleApp('./mediaPlayer.jpg')" class="appIcon">
+              <img src="./youtube.png" alt="" />
+            </div>
+            <div onclick="handleApp('./musicplayer.jpg')" class="appIcon">
+              <img src="./cd.png" alt="" />
+            </div>
+            <div onclick="handleApp('./dialpad.jpg')" class="appIcon">
+              <img src="./telephone.png" alt="" />
+            </div>
+          </div>
+          <!-- Time and Temp -->
+          <div class="timeAndTemp">
+            <div class="time">14:06 PM</div>
+            <div class="temp">
+              <div class="weather"><i class="fas fa-sun"></i> 29°C</div>
+              <div class="date">
+                <i class="fas fa-calendar-alt"></i> Mon, 15 Sep 2025
+              </div>
+            </div>
+          </div>
+          <!-- Logo -->
+          <div class="logo">
+            <img src="./logo_red.png" alt="" />
+          </div>
+          <div class="bottomNav">
+            <span><i class="fa-solid fa-bars"></i></span>
+            <span id="homeBtn"><i class="fa-solid fa-house"></i></span>
+            <span id="backBtn"><i class="fa-solid fa-caret-left"></i></span>
+          </div>
+        </div>
+        <img class="bgImg" src="./bg.jpg" alt="" />
+        <img id="prevImg" src="" alt="" />
+      </div>
+    </div>
+    <script>
+      const imgContainer = document.getElementById("prevImg");
+      const backBtn = document.getElementById("backBtn");
+      const homeBtn = document.getElementById("homeBtn");
+      imgContainer.style.display = "none";
+      const handleApp = (path) => {
+        imgContainer.style.display = "block";
+        imgContainer.src = path;
+      };
+      backBtn.addEventListener("click", () => {
+        imgContainer.style.display = "none";
+        imgContainer.src = "";
+      });
+      homeBtn.addEventListener("click", () => {
+        imgContainer.style.display = "none";
+        imgContainer.src = "";
+      });
+    </script>
+    <script src="./animate.js"></script>
+  </body>
+</html>
